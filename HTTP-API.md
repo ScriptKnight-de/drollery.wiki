@@ -21,6 +21,8 @@ curl -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
 | `POST` | `/api/v1/items` | upload one file |
 | `POST` | `/api/v1/albums` | create an album |
 | `GET` | `/api/v1/albums/{id}/tracks` | the tracks of an album |
+| `GET` `POST` | `/api/v1/boards` | list or create soundboards |
+| `GET` `PATCH` `DELETE` | `/api/v1/boards/{id}` | one soundboard; `PATCH` renames it or sets its sounds in order |
 | `POST` | `/api/v1/ingest` | download a link |
 | `GET` | `/api/v1/tags?q=` | tag suggestions |
 | `GET` | `/api/v1/people?q=` | people suggestions |
