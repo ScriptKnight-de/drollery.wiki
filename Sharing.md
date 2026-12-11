@@ -13,11 +13,11 @@ your own time) and optionally add a label such as "For Alex".
 ## Send it
 
 - **Send to** opens WhatsApp, Telegram, Threema, Facebook, X, SMS or email with the link filled in.
-- **Share…** opens your phone's share sheet.
+- **Share...** opens your phone's share sheet.
 - **Copy link** and **Copy file link** copy the page or the raw file.
 
 For the picture and title to appear in the chat, the link must be reachable from the internet over **https**. Set your
-public address under [Settings › Shares](Settings#shares).
+public address under [Settings > Shares](Settings#shares).
 
 ## Send the file itself
 
@@ -45,7 +45,7 @@ An expired or revoked link says so:
 
 ## Managing links
 
-**Settings › Shares** lists every link with its status and view count, and revokes any of them at once.
+**Settings > Shares** lists every link with its status and view count, and revokes any of them at once.
 
 ![All share links](images/settings-shares.jpg)
 

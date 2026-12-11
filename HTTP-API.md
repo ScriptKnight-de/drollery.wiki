@@ -1,6 +1,6 @@
 # HTTP API
 
-For scripts, browser extensions and phone apps. Create a key under **Settings › API keys** and send it with every request:
+For scripts, browser extensions and phone apps. Create a key under **Settings > API keys** and send it with every request:
 
 ```bash
 curl -H "Authorization: Bearer $KEY" https://drollery.example.org/api/v1/me

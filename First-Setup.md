@@ -10,7 +10,7 @@ strangers from claiming your library before you do.
 Enter the code, choose a user name and a password (at least 10 characters). This account is the **admin**. The same page
 can [restore a backup](Backup-Restore-and-Updates) instead.
 
-You land on **Settings › AI models**. AI is optional: skip it and come back later if you like.
+You land on **Settings > AI models**. AI is optional: skip it and come back later if you like.
 
 ## 2. Sign in
 
@@ -20,8 +20,8 @@ After 5 wrong passwords for one name (or 30 from one address) sign-in is blocked
 
 ## 3. Turn on two-factor sign-in (recommended)
 
-Under **Settings › Security** press **Set up two-factor**, scan the QR code with an authenticator app (Aegis, Google
-Authenticator, 1Password, Bitwarden …) and type the 6-digit code.
+Under **Settings > Security** press **Set up two-factor**, scan the QR code with an authenticator app (Aegis, Google
+Authenticator, 1Password, Bitwarden ...) and type the 6-digit code.
 
 ![Setting up two-factor sign-in](images/two-factor-setup.jpg)
 

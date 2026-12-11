@@ -12,8 +12,8 @@ Everyone sees **the same library**. The role decides what they may change.
 
 ## Add a user
 
-**Settings › Users**: enter a name and password, choose the role, press **Add user**. Give them the password; they can
-change it under Settings › Security.
+**Settings > Users**: enter a name and password, choose the role, press **Add user**. Give them the password; they can
+change it under Settings > Security.
 
 ![User management](images/settings-users.jpg)
 

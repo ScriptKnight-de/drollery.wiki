@@ -7,7 +7,7 @@ overwrite yours.
 
 ### Managing tags
 
-**Settings › Tags** lists every tag with how often it is yours and how often it is the AI's.
+**Settings > Tags** lists every tag with how often it is yours and how often it is the AI's.
 
 ![Managing tags](images/settings-tags.jpg)
 

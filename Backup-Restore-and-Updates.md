@@ -2,7 +2,7 @@
 
 ## Back up from the web interface
 
-**Settings › Backup**:
+**Settings > Backup**:
 
 - **Everything:** database and all files.
 - **Metadata only:** titles, tags, transcripts, people, accounts and settings. Small and quick, but no media.

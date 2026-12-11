@@ -27,8 +27,8 @@ Paste a link: the **server** downloads it in the background. Direct file links w
 
 Follow the download under [Jobs](Working-with-Items#background-jobs).
 
-- A site that needs a sign-in (Instagram, age-restricted videos …) needs your [cookies](Settings#cookies).
-- Links into your own network (`localhost`, `192.168.x.x` …) are refused unless you [allow them](Configuration#fetching-links-from-your-own-network).
+- A site that needs a sign-in (Instagram, age-restricted videos ...) needs your [cookies](Settings#cookies).
+- Links into your own network (`localhost`, `192.168.x.x` ...) are refused unless you [allow them](Configuration#fetching-links-from-your-own-network).
 
 ## Albums and audiobooks
 

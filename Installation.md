@@ -83,7 +83,7 @@ Keep it on your home network, or put a reverse proxy with HTTPS in front of it. 
 1. Set `DROLLERY_COOKIE_SECURE=1`.
 2. Set `DROLLERY_BIND=127.0.0.1` if the proxy runs on the same machine.
 3. Let the proxy accept large request bodies and long requests, or big uploads will fail.
-4. Enter your public address under **Settings › Shares**, so share links use it.
+4. Enter your public address under **Settings > Shares**, so share links use it.
 
 A minimal [Caddy](https://caddyserver.com) example:
 

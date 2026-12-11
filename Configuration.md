@@ -37,7 +37,7 @@ docker compose restart drollery
 | `max_album_tracks` | 500 | tracks per album |
 | `metadata_lookup` | `true` | offer online lookups |
 | `metadata_user_agent` | empty | name sent to lookup services |
-| `worker_concurrency` | 1 | background jobs at once (1–8) |
+| `worker_concurrency` | 1 | background jobs at once (1-8) |
 | `job_max_attempts` | 3 | tries before a job fails |
 | `fetch_timeout` | 900 | seconds for one link download |
 | `fetch_max_files` | 4 | files kept from one gallery link |

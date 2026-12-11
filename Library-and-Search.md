@@ -7,7 +7,7 @@ At the top is the upload zone, below it the search box, the type filters and the
 ![Upload zone, search and filters](images/library-top.jpg)
 
 - **Filters:** All, Images, GIFs, Clips, Sounds, Albums, Movies, each with its count.
-- **Sort:** automatic, newest, oldest, title A–Z or Z–A, largest, longest, best match.
+- **Sort:** automatic, newest, oldest, title A-Z or Z-A, largest, longest, best match.
 - **GIFs** play while the pointer is on their card.
 - New cards appear by themselves when a background download finishes.
 

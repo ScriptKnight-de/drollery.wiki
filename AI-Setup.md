@@ -11,11 +11,11 @@ AI is optional. Nothing is bundled and nothing runs until you set it up.
 
 ## Add a model
 
-**Settings › AI models › Add model**, pick a preset, adjust the address, save, and press **Test**.
+**Settings > AI models > Add model**, pick a preset, adjust the address, save, and press **Test**.
 
 ![Adding a model](images/settings-ai-model-new.jpg)
 
-Any OpenAI-compatible service works (Ollama, llama.cpp, LocalAI, OpenAI, OpenRouter, Groq …). Drollery asks the server for
+Any OpenAI-compatible service works (Ollama, llama.cpp, LocalAI, OpenAI, OpenRouter, Groq ...). Drollery asks the server for
 its model list, so you can pick the name instead of typing it. A model can also be a **command** on the server, for
 example `whisper-cli -m /models/ggml-tiny.bin -f {input} -nt`.
 
