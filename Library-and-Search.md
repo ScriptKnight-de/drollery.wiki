@@ -29,6 +29,18 @@ first. The **Sounds** filter turns the library into a soundboard.
 
 ![The Sounds filter](images/filter-sounds.jpg)
 
+## Soundboards
+
+A soundboard is your own collection of sounds, in the order you want them.
+
+1. Open **Soundboards** in the header and create one.
+2. Press **Edit** and add sounds from the list below the board.
+3. Drag a sound by its handle (or use the arrows) to arrange them.
+4. Press **Done** and play.
+
+You can also add a sound from its own page, and a sound can be on several boards. Editors and admins manage boards;
+viewers can play them.
+
 ## Selecting several items
 
 Press **Select**, then click cards (Shift marks a range, Esc leaves the mode).

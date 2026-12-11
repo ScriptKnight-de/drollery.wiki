@@ -10,7 +10,7 @@ Used by the project's Compose file. Copy `.env.example` to `.env`; every line is
 |---|---|
 | `DROLLERY_PORT` | published port (default `8080`) |
 | `DROLLERY_BIND` | address the port is published on (default `0.0.0.0`; `127.0.0.1` behind a local reverse proxy) |
-| `DROLLERY_IMAGE` | image to pull, e.g. `ghcr.io/scriptknight-de/drollery:0.26.0` |
+| `DROLLERY_IMAGE` | image to pull, e.g. `ghcr.io/scriptknight-de/drollery:0.27.0` |
 | `DROLLERY_SETUP_CODE` | choose your own first-run code |
 | `DROLLERY_COOKIE_SECURE` | `1` when served over HTTPS |
 | `DROLLERY_PUBLIC_URL` | address used in share links (overrides the setting in the web interface) |
