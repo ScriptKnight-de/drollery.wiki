@@ -54,8 +54,8 @@ docker compose logs drollery
 | Tag | What you get |
 |---|---|
 | `latest` | the newest build of the main branch |
-| `0.25.2` | exactly that release |
-| `0.25` | the newest 0.25.x |
+| `0.26.0` | exactly that release |
+| `0.26` | the newest 0.26.x |
 
 The same image is in the Forgejo registry as `forgejo.scriptknight.de/scriptknight/drollery`.
 

@@ -33,4 +33,4 @@ items by link. No cloud, no tracking.
 - [HTTP API](HTTP-API)
 - [Troubleshooting](Troubleshooting)
 
-*This wiki describes version 0.25. All screenshots show a demo library with made-up content.*
+*This wiki describes version 0.26. All screenshots show a demo library with made-up content.*
