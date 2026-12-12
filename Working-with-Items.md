@@ -41,7 +41,9 @@ item** with the same title (plus "(cut)"), description, tags and people.
 
 Your original is never changed, unless you tick **Replace the original with the cut**: the original is then deleted when the
 cut is done (it does not go to the one-minute undo), and the [soundboards](Library-and-Search) it was on get the cut instead.
-A video is encoded again so the cut is exact, which takes a short while. Movies, albums and pictures cannot be cut. The
+A video is encoded again so the cut is exact, which takes a short while. Movies, albums and pictures cannot be cut.
+
+![Cutting a clip](images/cut.jpg) The
 [Android app](Android-App) and the [API](HTTP-API) can cut too.
 
 ## Card image
