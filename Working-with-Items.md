@@ -32,10 +32,23 @@ the file to H.264/AAC in the background. The original is never changed, and **Do
 Change the title, description, [people and tags](People-and-Tags) in the edit box and press **Save**. Whatever is playing
 keeps playing. AI tags are kept apart from yours: keep or remove them with one click.
 
+## Cut a clip down
+
+A clip or sound is often longer than it needs to be. Press **Cut** on its page: play it and press **Start here** and **End
+here** where the part you want begins and ends (or type the times, such as `1:12.5`), press **Play the cut** to check it, then
+**Cut**. The cut is made in the background (follow it under [Jobs](#background-jobs)) and appears in the library as a **new
+item** with the same title (plus "(cut)"), description, tags and people.
+
+Your original is never changed, unless you tick **Replace the original with the cut**: the original is then deleted when the
+cut is done (it does not go to the one-minute undo), and the [soundboards](Library-and-Search) it was on get the cut instead.
+A video is encoded again so the cut is exact, which takes a short while. Movies, albums and pictures cannot be cut. The
+[Android app](Android-App) and the [API](HTTP-API) can cut too.
+
 ## Card image
 
-**Card image** decides what the card shows. For a clip or movie, scrub to a moment and crop it; for a picture, drag and
-zoom; or upload your own picture. **Reset to automatic** goes back.
+**Card image** decides what the card shows. For a clip or movie, scrub to a moment and crop it: whenever you jump to another
+moment, the exact picture of it is shown, even when you did not press play. For a picture, drag and zoom; or upload your own
+picture. **Reset to automatic** goes back. The Android app has the same.
 
 ![Choosing the card image](images/card-image.jpg)
 

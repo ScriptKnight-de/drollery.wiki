@@ -22,6 +22,11 @@ items by link. No cloud, no tracking.
 - [People and tags](People-and-Tags)
 - [Sharing](Sharing): links, messengers, sending the file itself
 
+## Apps for your browser and phone
+
+- [Browser extension (Drollery Clipper)](Browser-Extension): save from any page in Chrome, Edge, Brave and Firefox
+- [Android app](Android-App): share into Drollery, browse, play, tidy up, cut
+
 ## Running it
 
 - [Settings](Settings): every tab explained
@@ -33,4 +38,4 @@ items by link. No cloud, no tracking.
 - [HTTP API](HTTP-API)
 - [Troubleshooting](Troubleshooting)
 
-*This wiki describes version 0.28. All screenshots show a demo library with made-up content.*
+*This wiki describes version 0.30. All screenshots show a demo library with made-up content.*

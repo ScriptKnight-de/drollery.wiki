@@ -12,6 +12,10 @@
 - [People and tags](People-and-Tags)
 - [Sharing](Sharing)
 
+**Apps**
+- [Browser extension](Browser-Extension)
+- [Android app](Android-App)
+
 **Administration**
 - [Settings](Settings)
 - [Users and roles](Users-and-Roles)

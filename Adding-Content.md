@@ -30,6 +30,11 @@ Follow the download under [Jobs](Working-with-Items#background-jobs).
 - A site that needs a sign-in (Instagram, age-restricted videos ...) needs your [cookies](Settings#cookies).
 - Links into your own network (`localhost`, `192.168.x.x` ...) are refused unless you [allow them](Configuration#fetching-links-from-your-own-network).
 
+## From your browser or phone
+
+The [browser extension](Browser-Extension) saves from any web page, and the [Android app](Android-App) takes whatever you share
+into it from other apps. Both send to your library with a key from **Settings > API keys**.
+
 ## Albums and audiobooks
 
 There is also a full form, with title, artist, cover and the option to look the details up online:

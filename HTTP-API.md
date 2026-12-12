@@ -1,6 +1,6 @@
 # HTTP API
 
-For scripts, browser extensions and phone apps. Create a key under **Settings > API keys** and send it with every request:
+For scripts, the [browser extension](Browser-Extension) and the [Android app](Android-App). Create a key under **Settings > API keys** and send it with every request:
 
 ```bash
 curl -H "Authorization: Bearer $KEY" https://drollery.example.org/api/v1/me
@@ -19,14 +19,26 @@ curl -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
 | `GET` | `/api/v1/items?q=&kind=&tag=&limit=&offset=` | search and list |
 | `GET` `PATCH` `DELETE` | `/api/v1/items/{id}` | read, change, delete |
 | `POST` | `/api/v1/items` | upload one file |
-| `POST` | `/api/v1/albums` | create an album |
+| `POST` | `/api/v1/albums` | create an album or audiobook from audio files and/or ZIPs |
+| `POST` | `/api/v1/movies` | add one video file as a movie, parody or synchro |
 | `GET` | `/api/v1/albums/{id}/tracks` | the tracks of an album |
 | `GET` `POST` | `/api/v1/boards` | list or create soundboards |
 | `GET` `PATCH` `DELETE` | `/api/v1/boards/{id}` | one soundboard; `PATCH` renames it or sets its sounds in order |
 | `POST` | `/api/v1/ingest` | download a link |
+| `POST` | `/api/v1/items/bulk` | one action for up to 500 items: tag, untag, add or remove people, start AI steps, delete |
+| `POST` | `/api/v1/undo/{token}` | bring back what a bulk delete removed (for one minute) |
+| `POST` | `/api/v1/items/{id}/process` | start transcribing or describing by hand |
+| `POST` | `/api/v1/items/{id}/trim` | cut a clip or sound down to `start` .. `end` seconds, as a new item or in place of the original |
+| `GET` `POST` | `/api/v1/items/{id}/lookup` | search the online details of an album or movie, and take them over |
+| `GET` `PUT` `DELETE` | `/api/v1/items/{id}/card` | the card image: read where it comes from, cut the square, go back to automatic |
+| `GET` | `/api/v1/items/{id}/frame?t=` | the still the card image is cut from |
+| `POST` | `/api/v1/items/{id}/card/picture` | use an uploaded picture as the card image (an album's cover) |
+| `POST` | `/api/v1/people` | create a person (all fields, and a picture from an address) |
+| `GET` `PATCH` | `/api/v1/people/{id}` | read or change a person |
+| `POST` | `/api/v1/people/{id}/picture` | set a person's picture from an uploaded file |
 | `GET` | `/api/v1/tags?q=` | tag suggestions |
 | `GET` | `/api/v1/people?q=` | people suggestions |
-| `GET` `POST` | `/api/v1/items/{id}/shares` | list or create share links |
+| `GET` `POST` | `/api/v1/items/{id}/shares` | list or create share links (for an album, also for one track) |
 | `DELETE` | `/api/v1/shares/{id}` | remove a share link |
 | `GET` | `/api/v1/jobs` | background queue |
 | `POST` | `/api/v1/jobs/{id}/retry` | retry a failed job |

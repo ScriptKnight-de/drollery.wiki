@@ -53,6 +53,19 @@ its volume. `000`: the Whisper container is not running.
 
 Whisper needs the CPU feature AVX2. On a virtual machine, set the CPU type to `host`.
 
+## The online lookup cannot be reached
+
+"Could not reach the lookup service (...)" means your **server** cannot reach MusicBrainz (albums) or TMDB/IMDb (movies). The
+text in brackets says which host and what the network answered: `Name or service not known` is a name that does not resolve
+(DNS), `ConnectTimeout` is a blocked connection (firewall or proxy), `refused` is a closed port. The web page, the
+[Android app](Android-App) and the API all use the same lookup, so they fail together. Test from the container:
+
+```bash
+docker exec drollery python -c "import httpx;print(httpx.get('https://musicbrainz.org/ws/2/release?query=abbey&fmt=json').status_code)"
+```
+
+`200` means the container can reach it. Anything else is your network.
+
 ## The lookup says the service is busy
 
 MusicBrainz limits requests. Wait a few seconds.

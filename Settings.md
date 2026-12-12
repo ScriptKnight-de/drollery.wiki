@@ -44,8 +44,7 @@ See [Users and roles](Users-and-Roles).
 
 ## API keys
 
-One key per app or device, so you can revoke a single one. A key is shown **once**. It has the same rights as its owner.
-See [HTTP API](HTTP-API).
+One key per app or device, so you can revoke a single one. Choose its kind: *Browser extension* (for the [browser extension](Browser-Extension)), *Android app* (for the [Android app](Android-App)) or *Something else* (your own scripts). A key is shown **once**. It has the same rights as its owner. See [HTTP API](HTTP-API).
 
 ![API keys](images/settings-api-keys.jpg)
 
