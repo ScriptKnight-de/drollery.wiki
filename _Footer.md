@@ -1,1 +1,1 @@
-Drollery is free and open source (MIT) - [Repository](https://forgejo.scriptknight.de/scriptknight/drollery)
+Drollery is free and open source (MIT) - [Repository](https://github.com/ScriptKnight-de/drollery)

@@ -10,8 +10,7 @@ no accounts with anyone.
 
 ## Install and connect
 
-1. Download the APK from the releases page on [GitHub](https://github.com/ScriptKnight-de/drollery-android/releases) or
-   [Forgejo](https://forgejo.scriptknight.de/scriptknight/drollery-android/releases) and install it. An update installs over
+1. Download the APK from the releases page on [GitHub](https://github.com/ScriptKnight-de/drollery-android/releases) and install it. An update installs over
    the old version and keeps your settings.
 2. In Drollery open **Settings > API keys** and create a key of the kind *Android app* (see [Settings](Settings#api-keys)).
 3. In the app enter your server's address and the key. A password manager such as Bitwarden can fill both: the address as the

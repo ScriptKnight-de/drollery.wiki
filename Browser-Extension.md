@@ -19,8 +19,7 @@ you type. It speaks English and German (the browser's own language decides).
 ## Install
 
 Download the file for your browser from the releases page on
-[GitHub](https://github.com/ScriptKnight-de/drollery-clipper/releases) or
-[Forgejo](https://forgejo.scriptknight.de/scriptknight/drollery-clipper/releases):
+[GitHub](https://github.com/ScriptKnight-de/drollery-clipper/releases):
 
 | File | For |
 |---|---|

@@ -45,4 +45,4 @@ curl -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
 | `GET` | `/media/{id}`, `/thumb/{id}` | the file and its thumbnail |
 
 `kind` is `image`, `gif`, `video`, `audio`, `album` or `movie`. A viewer's key can only use `GET` (and cannot list share
-links). Request details are in [docs/api.md](https://forgejo.scriptknight.de/scriptknight/drollery/src/branch/main/docs/api.md).
+links). Request details are in [docs/api.md](https://github.com/ScriptKnight-de/drollery/blob/main/docs/api.md).

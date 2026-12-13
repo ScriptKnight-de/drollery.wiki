@@ -43,7 +43,7 @@ It adds hardening (read-only filesystem, no Linux capabilities), reads a `.env` 
 containers.
 
 ```bash
-git clone https://forgejo.scriptknight.de/scriptknight/drollery.git
+git clone https://github.com/ScriptKnight-de/drollery.git
 cd drollery
 docker compose up -d          # add --build to build the image from this folder
 docker compose logs drollery
@@ -56,8 +56,6 @@ docker compose logs drollery
 | `latest` | the newest build of the main branch |
 | `0.28.1` | exactly that release |
 | `0.28` | the newest 0.28.x |
-
-The same image is in the Forgejo registry as `forgejo.scriptknight.de/scriptknight/drollery`.
 
 ## Open it
 
