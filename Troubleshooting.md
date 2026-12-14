@@ -17,6 +17,12 @@ docker compose exec drollery python -m drollery reset-admin --user NAME
 It prints a new password and turns two-factor off for that account. "Too many attempts": wait 15 minutes or restart the
 container.
 
+**Everybody is locked out at once** behind a reverse proxy: Drollery sees every visitor as the proxy. Name the proxy in
+`FORWARDED_ALLOW_IPS`, see [Behind a reverse proxy](Configuration#behind-a-reverse-proxy).
+
+**Signing in over plain http stopped working:** with an https public address set, use https at that host name, or the
+server's local address.
+
 ## An upload or link failed
 
 Open **Jobs**: the error is shown there, with a **Retry** button.

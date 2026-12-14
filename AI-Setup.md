@@ -19,6 +19,10 @@ Any OpenAI-compatible service works (Ollama, llama.cpp, LocalAI, OpenAI, OpenRou
 its model list, so you can pick the name instead of typing it. A model can also be a **command** on the server, for
 example `whisper-cli -m /models/ggml-tiny.bin -f {input} -nt`.
 
+> Command models added in the web interface are **off** until `allow_command_models = true` is set in
+> [`config.toml`](Configuration#configtoml). If you already use one, add that line after updating to 0.31. Commands written in
+> `config.toml` itself are not affected.
+
 ![Editing a model](images/settings-ai-model.jpg)
 
 Then assign it under **What each model does**, and choose whether it runs automatically for new items.

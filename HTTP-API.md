@@ -18,12 +18,12 @@ curl -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
 | `GET` | `/api/v1/me` | check a key |
 | `GET` | `/api/v1/items?q=&kind=&tag=&limit=&offset=` | search and list |
 | `GET` `PATCH` `DELETE` | `/api/v1/items/{id}` | read, change, delete |
-| `POST` | `/api/v1/items` | upload one file |
+| `POST` | `/api/v1/items` | upload one file; `title`, `description`, `tags` and `people` may come with it |
 | `POST` | `/api/v1/albums` | create an album or audiobook from audio files and/or ZIPs |
 | `POST` | `/api/v1/movies` | add one video file as a movie, parody or synchro |
 | `GET` | `/api/v1/albums/{id}/tracks` | the tracks of an album |
 | `GET` `POST` | `/api/v1/boards` | list or create soundboards |
-| `GET` `PATCH` `DELETE` | `/api/v1/boards/{id}` | one soundboard; `PATCH` renames it or sets its sounds in order |
+| `GET` `PATCH` `DELETE` | `/api/v1/boards/{id}` | one soundboard; `PATCH` renames it or sets its sounds in order (with `expected`, it answers 409 if the board was changed meanwhile) |
 | `POST` | `/api/v1/ingest` | download a link |
 | `POST` | `/api/v1/items/bulk` | one action for up to 500 items: tag, untag, add or remove people, start AI steps, delete |
 | `POST` | `/api/v1/undo/{token}` | bring back what a bulk delete removed (for one minute) |
@@ -41,8 +41,8 @@ curl -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
 | `GET` `POST` | `/api/v1/items/{id}/shares` | list or create share links (for an album, also for one track) |
 | `DELETE` | `/api/v1/shares/{id}` | remove a share link |
 | `GET` | `/api/v1/jobs` | background queue |
-| `POST` | `/api/v1/jobs/{id}/retry` | retry a failed job |
+| `POST` | `/api/v1/jobs/{id}/retry` | retry a failed or cancelled job |
 | `GET` | `/media/{id}`, `/thumb/{id}` | the file and its thumbnail |
 
 `kind` is `image`, `gif`, `video`, `audio`, `album` or `movie`. A viewer's key can only use `GET` (and cannot list share
-links). Request details are in [docs/api.md](https://github.com/ScriptKnight-de/drollery/blob/main/docs/api.md).
+links or use the online lookup). Request details are in [docs/api.md](https://github.com/ScriptKnight-de/drollery/blob/main/docs/api.md).

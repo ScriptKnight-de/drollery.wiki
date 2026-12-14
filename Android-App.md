@@ -28,10 +28,16 @@ Choose **Clip to Drollery** in the share sheet of any app:
   save the link, and your server downloads what is behind it (best for YouTube and other video sites);
 - **pictures, videos and sounds**, one or many. Files Drollery cannot take (documents, SVG) are pointed out before anything is
   sent;
+- **a post on X or Twitter, TikTok, Instagram, Vimeo or Reddit**: your server downloads the video or pictures of the post
+  itself, so there is nothing to pick;
 - **text**: saved as a card picture. In many apps you can select text and pick **Clip to Drollery** from its menu.
 
 Add a title, description, tags and people before saving. The **+** button clips from inside the app: paste from the
-clipboard, choose files, take a photo or type a link.
+clipboard, choose files, take a photo, or type a link or text.
+
+| The + button | Pick from a page | Add the details |
+|---|---|---|
+| <img src="images/app-add.jpg" width="240" alt="The ways to clip from inside the app"> | <img src="images/app-share-page.jpg" width="240" alt="Pictures of a shared web page, two of them picked"> | <img src="images/app-share-details.jpg" width="240" alt="Saving a text with title, tags, description and people"> |
 
 **Albums and movies.** Several audio files can be saved as one **album or audiobook** (artist and cover included); one video
 as a **movie, parody or synchro** (with its original title). Afterwards the app offers the online search of the details
@@ -47,8 +53,12 @@ Albums and audiobooks play track after track, with previous and next. **Sound pl
 leave the app or lock the phone, with controls and cover on the lock screen, in the notification and on your headset. It pauses
 for calls and when you unplug headphones. Videos pause when you leave.
 
-**Soundboards** are in the menu at the top of the library: tap a pad to play its sound, press the pencil to add sounds, drag
-them into order, rename or delete a board. Boards are shared with the web app.
+**Soundboards** are in the menu at the top of the library: tap a pad to play its sound, tap again to stop. Press the pencil to
+add sounds, drag them into order, rename or delete a board; or add a sound from its own page. Boards are shared with the web app.
+
+| An album | A sound | A soundboard |
+|---|---|---|
+| <img src="images/app-album.jpg" width="240" alt="An album with its player and tracks"> | <img src="images/app-sound.jpg" width="240" alt="The page of a sound with its big button"> | <img src="images/app-soundboard.jpg" width="240" alt="A soundboard with six pads, one playing"> |
 
 ## Tidy up
 
@@ -62,22 +72,34 @@ them into order, rename or delete a board. Boards are shared with the web app.
 - **Tasks** on an item's page start tagging and describing, transcribing, or the online search of an album's or movie's
   details. See [AI setup](AI-Setup).
 
+| Several at once | Tags and people | A person |
+|---|---|---|
+| <img src="images/app-select.jpg" width="240" alt="Three cards picked in the library"> | <img src="images/app-tags.jpg" width="240" alt="Tags and people on the page of an item"> | <img src="images/app-people.jpg" width="240" alt="The form of a person with picture"> |
+
 ## Cut, card image and sharing
 
 - **Cut** a clip or sound down to the part that matters: play it, take **Start here** and **End here** or drag the two ends,
   play the cut, and make it a new item with the same title, tags and people (or let it replace the original). See
   [Working with items](Working-with-Items#cut-a-clip-down).
 - **Card image:** choose the picture an item shows in the library: a video frame (a slider picks the moment), a square cut from
-  it, or your own picture.
+  it, or your own picture. A picture that is not good enough is reset to automatic with one tap.
 - **Share** the file itself to a messenger, or make a [share link](Sharing) for a time you choose. Every song of an album has
   its own share button. The **Open links** panel on an item's page lists the links that still work, with how often they were
   opened, and revokes any of them.
+
+| Cut | Card image | Open links |
+|---|---|---|
+| <img src="images/app-cut.jpg" width="240" alt="Choosing the part of a sound to keep"> | <img src="images/app-card-image.jpg" width="240" alt="Choosing the square an item shows in the library"> | <img src="images/app-open-links.jpg" width="240" alt="The open links of an item"> |
 
 ## Make it yours
 
 Under **Settings**: the **language** (as the phone, English or Deutsch), light, dark or like the phone, the three styles of the
 web app (Playful, Plain, Pixel), ten highlight colours and small, medium or large cards. The app icon follows the phone's light
 or dark theme. On Android 13 or newer the phone's own per-app language setting works too.
+
+| Settings | Pixel style | Plain, small cards |
+|---|---|---|
+| <img src="images/app-settings.jpg" width="240" alt="Language and appearance settings"> | <img src="images/app-pixel.jpg" width="240" alt="The library in the Pixel style"> | <img src="images/app-plain.jpg" width="240" alt="The library in the Plain style with small cards"> |
 
 ## Which server version it needs
 
@@ -93,6 +115,10 @@ or dark theme. On Android 13 or newer the phone's own per-app language setting w
 
 The app says so when the server is too old for something you try.
 
+Two safeguards, in app versions after 0.9.1, need **Drollery 0.31**: a soundboard that was changed somewhere else in the
+meantime is not overwritten (the app says so and shows it as it is now), and title, tags and people travel with the file
+itself, so they are not lost when the answer to an upload is. Older servers work as before.
+
 ## When it does not work
 
 - **It cannot connect:** check the address (with `https://`) and the key; a key is shown only once, so make a new one if it was
@@ -101,5 +127,12 @@ The app says so when the server is too old for something you try.
   [Troubleshooting](Troubleshooting#the-online-lookup-cannot-be-reached).
 - **A feature is missing or answers "needs a newer server":** update Drollery; see the table above and
   [Backup, restore and updates](Backup-Restore-and-Updates).
+
+## Privacy
+
+The app talks to your own Drollery server. When you share a web page into it, your phone also loads that page and its
+pictures, so you can choose from them. The developer receives no data. The full text is in the privacy policy
+([English](https://github.com/ScriptKnight-de/drollery-android/blob/main/PRIVACY.md),
+[Deutsch](https://github.com/ScriptKnight-de/drollery-android/blob/main/PRIVACY.de.md)).
 
 The browser counterpart is the [browser extension](Browser-Extension).

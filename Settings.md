@@ -2,22 +2,24 @@
 
 Open **Settings** in the header. Which tabs you see depends on your [role](Users-and-Roles).
 
-| Tab | For | Who |
-|---|---|---|
-| [Profile](#profile) | email, language | everyone |
-| [Security](#security) | password, two-factor, sessions | everyone |
-| [Users](#users) | accounts and roles | admin |
-| [API keys](#api-keys) | apps and extensions | everyone |
-| [AI models](#ai-models) | transcription and tagging | admin |
-| [Cookies](#cookies) | downloads that need a sign-in | admin |
-| [Backup](#backup) | download and automatic backups | admin |
-| [People](People-and-Tags#people) | creators | everyone (changes: editor) |
-| [Tags](People-and-Tags#managing-tags) | rename, merge, delete | editor |
-| [Duplicates](#duplicates) | find copies | editor |
-| [Shares](#shares) | all links | editor (address and limits: admin) |
-| [Online lookup](#online-lookup) | movie database keys | admin |
-| [Impressum and privacy notice](#impressum-and-privacy-notice) | legal pages | admin |
-| [About](#about) | version | everyone |
+The tabs are grouped into **Account**, **Library** and **Server**.
+
+| Group | Tab | For | Who |
+|---|---|---|---|
+| Account | [Profile](#profile) | email, language | everyone |
+| Account | [Security](#security) | password, two-factor, sessions | everyone |
+| Account | [API keys](#api-keys) | apps and extensions | everyone |
+| Account | [About](#about) | version | everyone |
+| Library | [People](People-and-Tags#people) | creators | everyone (changes: editor) |
+| Library | [Tags](People-and-Tags#managing-tags) | rename, merge, delete | editor |
+| Library | [Duplicates](#duplicates) | find copies | editor |
+| Library | [Shares](#shares) | all links | editor (address and limits: admin) |
+| Server | [Users](#users) | accounts and roles | admin |
+| Server | [AI models](#ai-models) | transcription and tagging | admin |
+| Server | [Cookies](#cookies) | downloads that need a sign-in | admin |
+| Server | [Backup](#backup) | download and automatic backups | admin |
+| Server | [Online lookup](#online-lookup) | movie database keys | admin |
+| Server | [Impressum and privacy notice](#impressum-and-privacy-notice) | legal pages | admin |
 
 Small **?** symbols explain a setting when you hover over them.
 

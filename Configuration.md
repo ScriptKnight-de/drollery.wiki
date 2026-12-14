@@ -10,13 +10,31 @@ Used by the project's Compose file. Copy `.env.example` to `.env`; every line is
 |---|---|
 | `DROLLERY_PORT` | published port (default `8080`) |
 | `DROLLERY_BIND` | address the port is published on (default `0.0.0.0`; `127.0.0.1` behind a local reverse proxy) |
-| `DROLLERY_IMAGE` | image to pull, e.g. `ghcr.io/scriptknight-de/drollery:0.28.1` |
+| `DROLLERY_IMAGE` | image to pull, e.g. `ghcr.io/scriptknight-de/drollery:0.31.0` |
 | `DROLLERY_SETUP_CODE` | choose your own first-run code |
-| `DROLLERY_COOKIE_SECURE` | `1` when served over HTTPS |
+| `DROLLERY_COOKIE_SECURE` | `1` when served over HTTPS. Not needed when a trusted proxy says so, or when you browse the https address set as public address |
+| `FORWARDED_ALLOW_IPS` | address or network of your reverse proxy, see [Behind a reverse proxy](#behind-a-reverse-proxy) |
 | `DROLLERY_PUBLIC_URL` | address used in share links (overrides the setting in the web interface) |
 | `COMPOSE_PROFILES` | `whisper`, `ollama` or `whisper,ollama` |
 | `WHISPER_MODEL`, `WHISPER_CPUS`, `WHISPER_MEM_LIMIT` | Whisper model and limits |
 | `OLLAMA_CPUS`, `OLLAMA_MEM_LIMIT` | Ollama limits (default 4 cores, 4 GB) |
+
+## Behind a reverse proxy
+
+Drollery limits wrong sign-ins and unknown share links per visitor address, and marks its cookies Secure when the visit came
+over https. A proxy hides both unless Drollery trusts what it says (`X-Forwarded-For` and `X-Forwarded-Proto`, which the proxy
+has to send, together with the original `Host`):
+
+```bash
+FORWARDED_ALLOW_IPS=172.16.0.0/12   # a proxy on the same machine or in a Docker network
+DROLLERY_BIND=127.0.0.1             # only for a proxy on the same machine: nobody else can reach the port
+```
+
+For a proxy on another machine, put that machine's address. Name only the proxy: whoever is trusted here can claim to be any
+visitor, so never use `*` while the port is open to the network.
+
+With an https public address set, signing in over plain http at that same host name does not work, because the cookie is
+Secure. Other addresses, such as the server's local one, are not affected.
 
 ## `config.toml`
 
@@ -31,6 +49,7 @@ docker compose restart drollery
 
 | Setting | Default | Meaning |
 |---|---|---|
+| `allow_command_models` | `false` | allow [AI models](AI-Setup) added in the web interface to be a command that Drollery runs; commands written in `config.toml` itself always run |
 | `max_upload_mb` | 10240 | largest uploaded or downloaded file |
 | `max_movie_mb` | 16384 | largest movie |
 | `max_album_mb` | 2048 | all tracks of one album, and an unpacked ZIP |

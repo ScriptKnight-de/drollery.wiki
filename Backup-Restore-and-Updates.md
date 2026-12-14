@@ -54,6 +54,9 @@ docker run -d --name drollery --restart unless-stopped -p 8080:8080 -v drollery-
   ghcr.io/scriptknight-de/drollery:latest
 ```
 
+> **Using a local command AI model?** Since 0.31 a command model added in the web interface only runs with
+> `allow_command_models = true`, see [AI setup](AI-Setup#add-a-model).
+
 > **Coming from 0.23 or older?** Make a backup first. Version 0.24 moves your files into
 > [readable folders](Files-on-Disk) at its first start, and older versions cannot find them afterwards.
 

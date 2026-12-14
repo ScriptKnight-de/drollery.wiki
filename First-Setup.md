@@ -26,7 +26,7 @@ Authenticator, 1Password, Bitwarden ...) and type the 6-digit code.
 ![Setting up two-factor sign-in](images/two-factor-setup.jpg)
 
 You get **backup codes**. Store them somewhere safe: each works once, for when your phone is gone. From now on signing in
-has a second step, and password managers can fill the code in.
+has a second step, and password managers can fill the code in. A pasted or filled-in code is sent at once.
 
 ![The second sign-in step](images/two-factor-login.jpg)
 

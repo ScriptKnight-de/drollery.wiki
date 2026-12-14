@@ -64,6 +64,7 @@ picture. **Reset to automatic** goes back. The Android app has the same.
 
 Downloads, transcription, AI tagging and video conversion run in the background. **Jobs** in the header lists them with
 the time each was added, started and finished, and how long it took. A failed job shows its error and can be retried.
+Admins and editors can **cancel** a queued job, and a running download, conversion or cut.
 
 ![Background jobs](images/jobs.jpg)
 
@@ -71,4 +72,4 @@ Each item also has its own list, behind the **Background jobs** button, where yo
 
 ![Jobs of one item](images/item-jobs.jpg)
 
-Finished jobs are cleared after 30 days.
+Finished jobs are cleared after 30 days. Failed jobs stay until you remove them.

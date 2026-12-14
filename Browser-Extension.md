@@ -58,9 +58,13 @@ The options also hold the clipping settings:
 
 ## Use it
 
-Click the toolbar button on a page. The popup has tabs for the media on the page, a link, a screenshot and selected text. Or
+Click the toolbar button on a page, or press **Alt+Shift+D** (you can change the shortcut in the browser's settings for
+extension shortcuts). The popup has tabs for the media on the page, a link, a screenshot and selected text. Or
 right-click an image, video, sound, link, selected text or the page and choose **Drollery > Save to Drollery** (saves at
 once, with your default tags) or **Clip with details...**.
+
+Several files or a playlist are sent in the background: you can close the popup, the toolbar button shows how far it is, and
+reopening the popup gives you a **Stop** button.
 
 After saving, **Open in Drollery** goes to the tab where your Drollery is already open, and only opens a new one when there is
 none.
